@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #faf4ec;
+  --color-surface: #fffdf9;
+  --color-surface-muted: #f2e7d8;
+  --color-surface-subtle: #eadbc8;
+  --color-ink: #2b1b12;
+  --color-ink-secondary: #5c4332;
+  --color-ink-muted: #7d614d;
+  --color-hairline: #e2d3c1;
+  --color-accent: #6b3a1e;
+  --color-accent-hover: #522b15;
+  --color-accent-soft: #f5e6d3;
+  --color-caramel: #a86434;
+  --color-caramel-soft: #f9efe2;
+}
+
+@layer base {
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #faf4ec;
+    color: #2b1b12;
+    font-family: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overscroll-behavior: none;
+  }
+}
+
+.font-display {
+  font-family: "Fraunces", Georgia, serif;
+  font-variation-settings: "opsz" 72;
+}
+
+.font-editorial {
+  font-family: "Fraunces", Georgia, serif;
+  font-variation-settings: "opsz" 24;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}

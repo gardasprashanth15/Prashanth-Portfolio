@@ -1,0 +1,6 @@
+{
+  "name": "Speciality Coffee Cafe",
+  "description": "Neo-brutalist specialty coffee cafe storefront, curated menu catalog, loyalty passport, and hyper-local delivery checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
